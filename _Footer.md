@@ -1,1 +1,1 @@
-Copyleft: AdhesionTek Dev Team
+Copyleft🄯 (2022): AdhesionTek Dev Team
