@@ -1,1 +1,1 @@
-Copyleft: AdhesionTek
+Copyleft: AdhesionTek Dev Team
