@@ -1,5 +1,6 @@
-# Welcome to the Quantum-Wormhole wiki!
-
+# Welcome to the ATQW wiki!
+## Basics
+ATQW stands for AdhesionTek Quantum Wormhole, which is a free open sourse implementation of Ocean Peace Quantum Wormhole.
 ## FAQs
 - [What is Quantum Wormhole?](https://github.com/AdhesionTek/Quantum-Wormhole/wiki/What-is-Quantum-Wormhole%3F)
 - Why Quantum Wormhole?
